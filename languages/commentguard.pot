@@ -1,0 +1,53 @@
+# Copyright (C) 2025 Serhan Demirel
+# This file is distributed under the same license as the CommentGuard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: CommentGuard 1.0\n"
+"Report-Msgid-Bugs-To: https://serhandemirel.com\n"
+"POT-Creation-Date: 2025-09-06 12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-09-06 12:00:00+00:00\n"
+"Last-Translator: Serhan Demirel <serhan@serhandemirel.com>\n"
+"Language-Team: Serhan Demirel <serhan@serhandemirel.com>\n"
+
+#: disable-comments.php:133
+msgid "CommentGuard"
+msgstr ""
+
+#: disable-comments.php:143
+msgid "Disable Comments on Post Types"
+msgstr ""
+
+#: disable-comments.php:150
+msgid "Whitelist Posts"
+msgstr ""
+
+#: disable-comments.php:157
+msgid "Delete All Comments"
+msgstr ""
+
+#: disable-comments.php:171
+msgid "Enter a comma-separated list of post IDs to whitelist."
+msgstr ""
+
+#: disable-comments.php:175
+msgid "This will permanently delete all comments from your database. This action cannot be undone."
+msgstr ""
+
+#: disable-comments.php:180
+msgid "Are you sure you want to delete all comments? Type 'DELETE' to confirm."
+msgstr ""
+
+#: disable-comments.php:215
+msgid "Security check failed."
+msgstr ""
+
+#: disable-comments.php:221
+msgid "All comments have been deleted."
+msgstr ""
+
+#: disable-comments.php:229
+msgid "Settings"
+msgstr ""

@@ -1,0 +1,11 @@
+<svg width="772" height="250" viewBox="0 0 772 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#50E3C2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="772" height="250" fill="url(#grad1)" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="60" fill="white" font-weight="bold">CommentGuard</text>
+  <path d="M386 175L386 162.5C386 150 375 137.5 362.5 137.5C350 137.5 337.5 150 337.5 162.5L337.5 175L325 175L325 212.5L400 212.5L400 175L386 175Z" fill="white" transform="translate(-362.5, -175) scale(0.5) translate(362.5, 175)"/>
+</svg>
